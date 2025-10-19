@@ -1,0 +1,31 @@
+// ========================================
+// EternaCloud Landing Page - Base Styles
+// ========================================
+// Component-Based Architecture
+// 
+// This file contains ONLY global configuration and utilities.
+// Component styles are in: _components/[page]/[component]/styles.scss
+// These compile to per-page bundles: dist/css/pages/[page].min.css
+
+// ========================================
+// Global Configuration & Utilities ONLY
+// @use rules MUST come first!
+// ========================================
+@use '_sass/_variables' as *;    // Colors, typography, spacing
+@use '_sass/_mixins' as *;       // Reusable SCSS functions
+@use '_sass/_base' as *;         // Reset, utilities, base styles
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+// ========================================
+// Component Styles Are Now Separate!
+// ========================================
+// Each component has its own styles.scss file:
+// - _components/_shared/site-header/styles.scss    → dist/css/global.min.css
+// - _components/_shared/search-modal/styles.scss   → dist/css/global.min.css
+// - _components/home/hero/styles.scss              → dist/css/pages/home.min.css
+// - _components/home/services/styles.scss          → dist/css/pages/home.min.css
+// - etc.
+//
+// This creates optimal per-page bundles for performance!

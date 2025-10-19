@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EternaCloud - One partnership makes change easy. Product lifecycle partner for data center teams.">
+    <title>EternaCloud - Product Lifecycle Partner</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/avif" href="images/favicon.avif">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Base Styles -->
+    <link rel="stylesheet" href="css/styles.min.css">
+    
+    <!-- Global Components -->
+    <link rel="stylesheet" href="css/global.min.css">
+    
+    <!-- Page Bundle -->
+    <link rel="stylesheet" href="css/pages/home.min.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-link" tabindex="1">Skip to main content</a>
+    
+    <!-- Shared: Site Header Component -->
+    <include src="_components/_shared/site-header/site-header.html"></include>
+    
+    <!-- Shared: Search Modal Component -->
+    <include src="_components/_shared/search-modal/search-modal.html"></include>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Home Page Components -->
+        <include src="_components/home/hero/hero.html"></include>
+        <include src="_components/home/services/services.html"></include>
+        <include src="_components/home/solutions/solutions.html"></include>
+        <include src="_components/home/process/process.html"></include>
+    </main>
+    
+    <!-- jQuery (Required for component scripts) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    
+    <!-- Global JavaScript (Header, Footer, etc.) -->
+    <script src="js/global.min.js"></script>
+    
+    <!-- Page-Specific JavaScript Bundle (Home) - Only home components -->
+    <script src="js/pages/home.min.js"></script>
+</body>
+</html>
+

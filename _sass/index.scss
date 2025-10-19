@@ -1,0 +1,11 @@
+// _sass/index.scss
+// Central export point for Sass configuration (variables & mixins only)
+// This allows components to import everything with: @use '_sass' as *;
+
+// Forward only configuration modules (no actual CSS rules)
+@forward '_variables';
+@forward '_mixins';
+
+// Note: '_base' contains actual CSS and should NOT be forwarded here
+// It's only imported in global.scss to avoid duplication
+
